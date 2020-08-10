@@ -1,6 +1,26 @@
 
 # Human Coronavirus Studies 1970 to 1990
 
+This time slice covers a broad range of studies on coronaviruses. It includes known human coronavirus strands of this time (229E and OC43) and strands in animals that are related viruses: 
+* FIPV, canine coronavirus (CCV), transmissible gastroenteritis virus (TGEV) of swine, and human respiratory coronaviruses of the 229E group comprise an antigenic cluster of closely related viruses within the Coronaviridae family
+
+* This consistency in the length of surface projections has also been reported with avian infectious bronchitis virus (IBV), mouse hepatitis virus (MHV), and human coronavirus strain 229E
+
+Electron microscopy is a useful tool for examining how coronaviruses infect cells:
+* In the organ cultures, the villous epithelium became detached and large numbers of coronavirus particles were seen by electron microscopy both in the medium and in thin sections of the intestinal epithelial cells, where the virus appeared to be multiplying
+
+Human Coronaviruses have similarities to animal ones:
+* HCV can be divided into two antigenically distinct groups: one is represented by HCV-0C43, which shares antigenicity with coronaviruses of some other species, such as bovine coronavirus (BCV) and mouse hepatitis virus (MHV) 
+
+* Human coronavirus 229E is compared to coronaviruses in mice and also in birds: "As no previous comparative studies have been made on the detailed structure of different coronaviruses, we have analysed the morphology by negative staining of three coronaviruses: avian infectious bronchitis virus strain Connecticut (IBV Conn), human coronavirus strain 229E (HCV 229E) and mouse hepatitis virus strain 3 "
+Viral infections in the respiratory tract can be aggravated by other conditions: 
+
+*  By confining our analysis to specific viral infections, we were able to demonstrate that infections with influenza viruses were more likely to have adverse effects in patients with COPD than were infections with most of the other common respiratory viruses
+
+*  These results suggest that viral infections of the respiratory tract in patients with chronic obstructive pulmonary disease are associated with increased colonization by potentially pathogenic bacteria and may also predispose to infection 
+
+
+
 
 ## Topic Coronaviridae family: Topic words 
 

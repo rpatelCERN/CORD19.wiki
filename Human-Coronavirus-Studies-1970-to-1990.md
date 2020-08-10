@@ -13,14 +13,14 @@ Human Coronaviruses have similarities to animal ones:
 * HCV can be divided into two antigenically distinct groups: one is represented by HCV-0C43, which shares antigenicity with coronaviruses of some other species, such as bovine coronavirus (BCV) and mouse hepatitis virus (MHV) 
 
 * Human coronavirus 229E is compared to coronaviruses in mice and also in birds: "As no previous comparative studies have been made on the detailed structure of different coronaviruses, we have analysed the morphology by negative staining of three coronaviruses: avian infectious bronchitis virus strain Connecticut (IBV Conn), human coronavirus strain 229E (HCV 229E) and mouse hepatitis virus strain 3 "
+
 Viral infections in the respiratory tract can be aggravated by other conditions: 
 
 *  By confining our analysis to specific viral infections, we were able to demonstrate that infections with influenza viruses were more likely to have adverse effects in patients with COPD than were infections with most of the other common respiratory viruses
 
 *  These results suggest that viral infections of the respiratory tract in patients with chronic obstructive pulmonary disease are associated with increased colonization by potentially pathogenic bacteria and may also predispose to infection 
 
-
-
+* Infections of the respiratory tract are the most common form of illness in infants and children.
 
 ## Topic Coronaviridae family: Topic words 
 

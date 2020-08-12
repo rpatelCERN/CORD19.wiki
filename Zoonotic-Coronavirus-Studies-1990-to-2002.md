@@ -2,6 +2,8 @@
 
 Across topics the paper titled "The Molecular Biology of Coronaviruses" is  a key publication. 
 
+A particular focus is the "S" protein" or spike glycoprotein, which initiates the binding to the receptors of target cells and viral infection. The spike protein is also a key piece of research to study neutralizing monoclonal antibodies. 
+
 S Protein and monoclonal antibodies
 * "Monoclonal antibodies (MAb) against the S protein of most coronaviruses can neutralize viral infectivity; thus, it is assumed that the S protein mediates virus binding to the receptors on target cells."
 * "Recent evidence has shown that the S protein ofTGEV, IBV, FIPV and BCV induces neutralizing monoclonal antibodies "
@@ -9,49 +11,65 @@ S Protein and monoclonal antibodies
 * "We are particularly interested in understanding cell surface the spike protein can bind to the receptor murine coronavirus nucleocapsid formation and the interon neighboring host cells"
 * "In the case of other coronaviruses such as transmissible gastroenteritis virus (TGEV), infectious bronchitis virus (IBV), and mouse hepatitis virus (MHV), the S protein appears to be the major inducer of protective immunity"
 * " The S protein forms the peplomers of the virus and consists of 1447 or 1449 amino acids, depending on the viral strain (Rasschaert and Laude, 1987; Jacobs et a/... Previously, we have located these four sites within the 543 N-terminal amino acids of the S protein ... "
-The role of the spike glycoprotein and other structural proteins
+* "Recently, using targeted recombination, we have demonstrated that the spike gene ofMHV-4 is sufficient to confer this highly neurovirulent phenotype to MHV-A59"
+
+***
+
+In addition to the spike protein, the other key structures of the coronavirus are the membrane M, envelope E, nucleoprotein N proteins and the open reading frame (ORF)
+
 * "Avian infectious bronchitis virus (IBV) was the first coronavirus to be isolated, from the domestic fowl, and propagated in the 1930s... The S protein is large, ranging from some 1160 (IBV) to 1452 amino acids (FCV)...  Table I ) and with respect to the number and position of nonstructural protein genes...  The binding domain has been mapped to the N-terminal 330 amino acids of MHV S1 protein...  The sequence of the M protein reveals that the M polypeptides comprise 225-230 amino acids, except for some members of the TGEV group, which have an additional 30 or so residues a t the amino terminus, forming a cleavable membrane insertion signal"
 * "N proteins of 27 different infectious bronchitis virus (IBV) strains isolated in USA, UK, Holland, Saudi Arabia, and Japan were shown to have greater than 94% identity at the amino acid level "
 * "Thus, coronavirus assembly can take place through interactions largely independent of the participation of the nucleocapsid or the spike glycoprotein... The remaining essential structural protein, the spike glycoprotein S, is the object of intense scrutiny by many researchers seeking to understand its central roles in receptor binding and initiation of infection through fusion with the host cell membrane."
 * "It contains 7-8 functional genes, 4 or 6 of which (the spike S, membrane M, envelope E, nucleoprotein N, and in some strains an internal (I) open reading frame (ORF) of N gene and the hemagglutinin-esterase (HE)) encode structural proteins [15, 35] ...  In addition, several non-structural proteins are encoded by the coronavirus"
-* "Recently, using targeted recombination, we have demonstrated that the spike gene ofMHV-4 is sufficient to confer this highly neurovirulent phenotype to MHV-A59"
-* " This large RNA size imposes a severe burden on the virus because such an RNA can be expected to accumulate a large number of errors during RNA replication, assuming that the error frequency of coronaviral RNA polymerase is comparable to that of other RNA viruses"
-Sialic Acid (or lack of it)
 
-Comparison in the family of coronaviruses: Pigs, cows, cats and mice
-* "The predicted amino acid sequences of PEDV suggest that this virus belongs to the same genetic subset as transmissible gastroenteritis virus (TGEV), feline infectious peritonitis virus (FIPV), and human respiratory coronavirus 229E"
+***
+
+Comparisons of families of coronaviruses (both human and animal) point to a potentially common origin:
+
 * "The antigenic and genomic similarities amongst the porcine, canine and feline coronaviruses have led to speculation on the common origins of the coronaviruses"
 * "The close resemblance and the low incidence of FIP despite the high proportion of feline coronavirus (FCV) seropositive cats have led to the hypothesis that FECV carriers are the source of FIPV which is generated de nova from FECV by minor mutations ("
-* "The aim of the current study was to compare the sensitivity and specificity of two assays, immunofluorescence (IF) with monoclonal antibodies (mAbs) and RT-PCR, for the rapid detection of human coronaviruses in an experimental cell culture model as a first step in the design of rapid diagnostic procedures in clinical samples."
-* "MHV-JHM and MHV-A59 are mainly employed for studies of virus-induced demyelination in the central nervous system, whereas MHV-3 is a versatile model for the study of diseases of the liver and the lymphoreticular system"
+* "The predicted amino acid sequences of PEDV suggest that this virus belongs to the same genetic subset as transmissible gastroenteritis virus (TGEV), feline infectious peritonitis virus (FIPV), and human respiratory coronavirus 229E"
 
-Coronavirus and the Central Nervous System: 
-* "Given the existing experimental evidence for murine coronavirus involvement in virus-induced CNS disease in rodents, the possibility that the human coronaviruses are capable of causing a similar encephalomyelitis in humans remains open... The murine coronaviruses are capable of causing a variety of diseases in mice, such as hepatitis and gastroenteritis 4... It should be emphasized that, in addition to the murine coronavirus model of demyelination, there are a number of other excellent animal models for MS, such as the Theiler's murine encephalomyelitis virus (TMEV) system and the experimental allergic encephalomyelitis (EAE) model in mice and rats"
-* "Thus, these results effect of MHV-JHM on the function of oligodendrocytes and suggest that astrocytes have a role in the propagation astrocytes and for immune-mediated destruction in the of the immunopathologic process in both the human and chronic demyelinating disease"
-RNA and mRNA transcription and recombination
-* "This decade has seen the manipulation of these clones, and of complementary DNAs (cDNAs) of defective-interfering (DI) RNAs, to study coronavirus RNA replication, transcription, recombination, processing and transport of proteins, virion assembly, identification of cell receptors for coronaviruses, and processing of the polymerase"
-* "The finding that the N protein binds to the 5' and 3' ends of viral RNA suggests that the N protein may also modulate viral RNA synthesis because the ends of the RNA are likely involved in the regulation of RNA synthesis"
-* "Upon virus infection into susceptible cells, the viral genomic RNA serves both as an mRNA for translation of the putative RNA-dependent RNA polymerase polyprotein, which is required for subsequent RNA transcription and replication, and as a template for the synthesis of the genome-length, negative-strand RNA that in turn is used for the synthesis of the viral genome"
+***
+
+The large RNA genome of coronaviruses makes it susceptible to RNA recombination and mutation, so studying RNA recombination is a key topic:
+
+* "This large RNA size imposes a severe burden on the virus because such an RNA can be expected to accumulate a large number of errors during RNA replication, assuming that the error frequency of coronaviral RNA polymerase is comparable to that of other RNA viruses...  RNA recombination is one such mechanism""
 * "RNA recombination may also explain the difference in genome structure among different coronaviruses"
 * "This targeted RNA recombination promises to be a powerful tool... Similar to most RNA viruses, coronaviruses can readily generate DI particles when viruses are passaged in tissue culture at a high multiplicity of infection"
-* "This large RNA size imposes a severe burden on the virus because such an RNA can be expected to accumulate a large number of errors during RNA replication, assuming that the error frequency of coronaviral RNA polymerase is comparable to that of other RNA viruses...  RNA recombination is one such mechanism""
+* "This decade has seen the manipulation of these clones, and of complementary DNAs (cDNAs) of defective-interfering (DI) RNAs, to study coronavirus RNA replication, transcription, recombination, processing and transport of proteins, virion assembly, identification of cell receptors for coronaviruses, and processing of the polymerase"
 * "For example, when an mRNA 7 or DI RNA containing the N gene of MHV was transfected into cells infected with an MHV ts mutant containing a defective N protein, recombination occurred between the DI RNA and the wild-type viral RNA, resulting in recombinant viruses which had a wild-type RNA sequence derived from the transfected RNA in place of the defective N gene"
-* "Subgenomic mRNAs may be synthesized by the processing of the positive-strand genomic RNA , or by transcription from negativestrand genomic RNA by a unique leader-primed transcription mechanism, in which short``free'' leader RNAs are used as primers for subgenomic mRNA synthesis , or by polymerase jumping from leader sequence to intergenic sequence during subgenomic mRNA synthesis on the negative-strand genomic RNA template "
-Epithelial cells, CoV Infection and Immune response
+* "Upon virus infection into susceptible cells, the viral genomic RNA serves both as an mRNA for translation of the putative RNA-dependent RNA polymerase polyprotein, which is required for subsequent RNA transcription and replication, and as a template for the synthesis of the genome-length, negative-strand RNA that in turn is used for the synthesis of the viral genome"
+
+***
+
+Epithelial cells in the respiratory tract and intensinal tract are often the target cells for coronaviruses:
+
+* "Primary replication is often limited to epithelial cells of the appeared to take place at the plasma membrane domain where the respective viral membrane proteins were respiratory or gastrointestinal tracts"
 * "In addition to being an enteric pathogen, BCV can also cause respiratory tract infections in a wide age range of calves...  Within the respiratory tract the primary sites of infection are the epithelial cells of the nasal cavity and trachea, where infection may lead to mild upper respiratory signs such as rhinitis, sneezing and coughing...  The virus may also infect the lower respiratory tract and cause minor lung lesions, but clinical signs are generally absexlt...  A more severe lower respiratory tract involvement has, however, also been reported"
 * "About 50% of the infections in calves have both enteric and respiratory tract involvement; however, only the respiratory tract (nostril, trachea, or lungs) may be involved in 25 % , and only the enteric cavity is involved in the other 25% of the cases"
 * "Production of large amounts of virus (Porcine Respiratory Virus) on the respiratory tract surface during several days supports the observation that virus is transmitted by the aerogenic route"
 * " On histological examination it is seen that the tall columnar epithelial cells which normally line the small intestinal villi and colonic ridges are replaced by cuboidal and squamous epithelial cells, and in severe infections there may even be areas of complete desquamation"
 * "Epithelial cells are important target cells for coronavirus infection...  Earlier we have shown that transmissible gastroenteritis coronavirus (TGEV) and mouse hepatitis coronavirus (MHV) are released from different sides of porcine and murine epithelial cells, respectively."
-* "Primary replication is often limited to epithelial cells of the appeared to take place at the plasma membrane domain where the respective viral membrane proteins were respiratory or gastrointestinal tracts"
-PCR for diagnosis:
+
+***
+
+Specific strands of coronavirus in mice could cause chronic demyelinating disease in humans:
+
+* "Given the existing experimental evidence for murine coronavirus involvement in virus-induced CNS disease in rodents, the possibility that the human coronaviruses are capable of causing a similar encephalomyelitis in humans remains open... The murine coronaviruses are capable of causing a variety of diseases in mice, such as hepatitis and gastroenteritis 4... It should be emphasized that, in addition to the murine coronavirus model of demyelination, there are a number of other excellent animal models for MS, such as the Theiler's murine encephalomyelitis virus (TMEV) system and the experimental allergic encephalomyelitis (EAE) model in mice and rats"
+* "Thus, these results effect of MHV-JHM on the function of oligodendrocytes and suggest that astrocytes have a role in the propagation astrocytes and for immune-mediated destruction in the of the immunopathologic process in both the human and chronic demyelinating disease"
+
+***
+
+PCR (polymerase chain reaction) is still a promising technique to diagnose coronavirus diseases, but they can be time consuming and labor intensive when including a reverse transcription step to make the test more accurate (avoiding cross-contamination).
+
 * " The presence of low maternal antibody titers to PRCV in pigs or BCV in calves did not prevent viral replication in the respiratory tract"
 * "5% of the FIP-suspected clinical cats were positive for feline coronaviruses suggested that the PCR test could potentially aid the diagnosis of coronavirus disease in cats by providing direct evidence of the virus infection"
 * "In combination with reverse transcription of a certain segment(s) of the viral RNA into DNA, the PCR test could detect all and differentiate each of the feline coronavirus infections in cultures and tissues"
+* "The aim of the current study was to compare the sensitivity and specificity of two assays, immunofluorescence (IF) with monoclonal antibodies (mAbs) and RT-PCR, for the rapid detection of human coronaviruses in an experimental cell culture model as a first step in the design of rapid diagnostic procedures in clinical samples."
 * " In addition, conventional PCR methods are time consuming due to several post-amplification steps, contain a certain risk of cross-contamination between the samples due to a separate labor-intensive reverse transcription (RT) step and a second PCR step in nested PCR systems, are limited in sensitivity and allow only relatively few samples to be processed at one time"
-## Topic 0: Topic words 
 
-transmissible gastroenteritis coronavirus, transmissible gastroenteritis virus, porcine respiratory coronavirus, neutralizing antibodies, porcine transmissible, porcine transmissible gastroenteritis, antigenic sites, monoclonal antibodies, infected cells, virus transmissible gastroenteritis
+
 ## Topic 0 Most Similar Documents 
 
 TF-IDF Score | Title | Link to Doc 

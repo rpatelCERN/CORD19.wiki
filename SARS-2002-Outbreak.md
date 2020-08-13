@@ -19,58 +19,7 @@ The animal reservoir of the SARS coronavirus is only speculated to be small mamm
 * "... infection by SARS-CoV can legitimately be considered a zoonosis, and wild mammals formed the initial reservoir of the virus-SARS-CoV has been isolated from palm-top civets and raccoon dogs in the live animal markets in southern China, and purveyors of these animals commonly show asymptomatic SARS-CoV seropositivity"
 
 
-Control of the spread of SARS lead to immediate government measures to ensuer that teh spread of the disease is limited across health care workers, patients, and the general public. Personal protective equipment is recommended including N95 masks. Hand hyiene guidelines is emphasized (especially the use of alcohol basedhand rubs and antimicrobial soap). Mobile SARS containment teams gather information on the SARS cases and recommend infection control practices. Contact tracing and quarentine were also implemented by the central Chinese government:
-
-* "Subsequent spread of the SARS-coronavirus from these cases to primary contacts within the health care system was in part due to the lack of recognition and immediate application of infection control procedures, including personal protective gear that would have prevented respiratory droplet transmission of the virus"
-
-* "With increasing understanding of the condition and the recognition of the magnitude of the problem by the central Chinese government, effective control measures including proper isolation of infected cases, meticulous contact tracing, appropriate quarantine and stringent infection control measures in the healthcare facilities"
-
-* "Since Hong Kong is a highly dense community, the government also emphasised the importance of avoiding: (1) places and restaurants that are too crowded, (2) traveling to areas considered as “hot spots” (places and building were SARS infections have been confirmed), (3) children's outings while schools are suspended, (4) kissing and shaking hands in social encounters, and (5) the importance of hand hygiene"
-
-* "A slew of information on infection control measures such as the use of the N-95 mask, gloves, shoe and head covers, goggles, gowns, hand washing, change of clothing, disinfection of facilities and isolation rooms and hospitals provided the public with a basic understanding of how to assess the risk of spread and the need to contain the disease "
-
-* "An N95 mask was applied, and the patient was triaged to the negative pressure airflow isolation room in the emergency department"
-
-* "Special handling procedures for garbage, linen, bedpans, and urinals are in place, and terminal cleaning of patient rooms is done when the patient leaves the emergency department."
-
-* "According to these new hand-hygiene guidelines, the use of an alcohol-based hand rub is the preferred method of hand hygiene in the health care setting...  Some investigators use other terms for hand hygiene, such as hand antisepsis, disinfection, degerming, decontamination, or sanitizing...  In general, “hand antisepsis” indicates hand hygiene with an antiseptic agent, either washing the hands with an antimicrobial soap or using an alcohol-based hand rub...  The recent epidemic of severe acute respiratory syndrome (SARS) emphasized the importance of good hand hygiene once again; alcohol effectively kills all coronaviruses"
-
-* "A total of 105 emergency department staff at our hospital have had their temperature monitored, initially three times a day until late August 2003, and now twice daily...With proper staff protection, effective triage and isolation of patients, and control of visitors, we managed to limit the transmission of SARS in our emergency department"
-
-* "Mobile SARS containment teams (mobile teams) were organized to investigate reported cases of SARS and to assess hospital infection control practices...  Activities of mobile teams included (1) categorization of SARS cases by use of epidemiologic, clinical, and laboratory data in comparison with the WHO case definition of SARS,15 (2) direct observation and demonstration of recommended SARS infection control practices, usually simultaneously, and (3) provision of personal protective equipment (PPE) to hospitals actively evaluating patients for SARS infection"
-
-* "The previous day, the Ministry of Health in Singapore had declared Tan Tock Seng Hospital (TTSH), where the first cluster of SARS infections happened, as the national SARS hospital...  These excellent case definitions were designed for epidemiological investigation but had limited utility for clinicians managing cases presenting to busy hospital emergency departments...  Whereas the universal use of PPE protected staff, an undiagnosed SARS patient, with no recorded fever, was the source of infection for two other patients in the emergency department and for the visitor to the adjacent bed...  PPE use is still mandated in emergency departments and isolation areas at the time of writing, although we have not had a single case of SARS in our hospital since the end of April 2003"
-
-
-
-
-The SARS pandemic illustrates several weak points in public health and government policy throughout the world. This time slice includes a range of topics on how government agencies could create systems to prepare for a new global health emergency. These measures include disease surveillance systems, training for public health and health care workers, information technology systemst to link data across fields, and tracking/monitoring cases. : 
-
-* "Realizing the weakness of its public health systems, China is undertaking tremendous efforts to improve its public health system by leveraging the power of information technology...  The Chinese central and local governments have appropriated sizable financial resources to build a public health emergency response information system (PHERIS)"
-
-* "Surveillance systems, including the National Electronic Telecommunications System for Surveillance (NETSS), the National Electronic Disease Surveillance System (NEDSS), the National Healthcare Safety Network (NHSN), and the Environmental Public Health Tracking Network"
-
-* "Other federal initiatives include: (1) the National Electronic Disease Surveillance System (NEDSS) which is an initiative that promotes the use of data and information system standards to advance the development of efficient, integrated, and interoperable surveillance systems at federal, state and local levels [19], (2) the BioNet which is a national network of public health laboratories and federal food regulatory agencies helping the CDC to rapidly detect and determine possible links between disease agents during terrorist attacks [20], and (3) the National Health Information Infrastructure (NHII) which is an initiative set forth to improve the effectiveness, efficiency and overall quality of health and health care in the US, a comprehensive knowledge-based network of interoperable systems, and the set of technologies, standards, applications, systems, values, and laws that support all facets of individual health, health care, and public health"
-
-* "Other key components of an effective SARS control strategy include the following: (1) systems for rapid and frequent communication of crucial information about SARS; (2) education and training of public health and health care workers about the clinical and epidemiological aspects of SARS, appropriate use and interpretation of laboratory tests, and best practices for effective use of infection control strategies; and (3) efficient information technology systems that provide a means to link clinical, epidemiological, and laboratory data on SARS cases and to disseminate this information locally, nationally, and globally, and systems that allow rapid identification, tracking, evaluation, and monitoring of contacts of SARS cases"
-
-* "In order to integrate isolated information systems which support communications for public health labs, the clinical community, and state and local health departments and to capitalize on the potential for a cross-fertilization of data exchange, some national level projects have been implemented in the US for early detection of public health threats"
-
-* "Unlike the UK national strategy documents and plans, the US National Health Information Infrastructure Strategy document (also known as "Information for Health") refers explicitly to GIS and real-time health and disease monitoring and states that "public health will need to include in its toolkit integrated data systems; high-quality community-level data; tools to identify significant health trends in real-time data streams; and geographic information systems" ...  Their experience is a good example of research into the kind of partnerships (community/academia) that are also required to realise the envisaged national spatial health information infrastructure in the UK"
-
-Aside from government preparadeness, a great deal of coordination across swaths of society is needed to address a public health emergency and inequality in resources across a nation is a major hurdle for combatting a pandemic  :
-
-* "There were significant disparities between "have" and "have not" provinces and regions in their capacity to address public health problems...  In addition, the resources to deliver comprehensive, high quality public health programs and services do not appear to be evenly distributed across Canada"
-
-* "Although aggregate global health indicators have improved substantially since the middle of the past century, the gross health inequalities highlighted in the Alma-Ata Declaration persist"
-
-* "Specifically, the following types of interactive systems are available only to a limited extent in most health departments: a health department online disease surveillance system, a statewide integrated electronic surveillance system, a statewide interactive video system, a wireless communication system, interactive videoconferencing, telemedicine linkages with laboratories, blast fax and e-mail, interactive, high-speed, fiber-optic video networks, and videoconferencing systems"
-
-* "Public health services are largely delivered through organized systems built around a base of governmental services administered by health departments at the national, state, and local levels...  However, other public- and private-sector organizations are involved in the development, delivery, and evaluation of public health services, and the role of these organizations is increasing in scope over time...  This is particularly evident in the development of effective public health responses to emergency situations... "
-
-* "In order to implement community-based public health measures and institution-based infection control measures, the involvement of multiple partners is needed, including key health professional groups, non-governmental organizations, the media, businesses and schools...  In Canada, information on health events is communicated openly and rapidly to the public, experts and health care providers to the media; therefore, public health spokespersons must be proactive in providing the correct information expediently to the public"
-
-* "There are a variety of broader issues that can influence the overall impact of the public health response, including economic support for individuals/organizations in isolation; ethical and legal issues related to public reporting of cases; mechanisms to enforce and create incentives to maintain quarantine, etc"
+***
 
 
 
@@ -104,6 +53,8 @@ SARS as a disease has two main contributions the replication of the virus in hos
 
 * " It is also important to analyze the immunogens in SARS-CoV and their capacity to elicit protective immunity, to better characterize the immune response for early diagnosis, and to understand the immunopathogenesis of the SARS"
 
+***
+
 The microbiology of SARS coronavirus builds on the expertise developed in the previous time slices. The complete viral genome of SARS is made available. Vero E6 cell cultures are often used to study the replication and inhibition of the virus as well as programmed cell death (apoptosis). A key finding is that the SARS coronavirus is mainly in the cytoplasm of infected cells. The main proteinese, the S (spike) protein, and ACE2 receptor are all potential components in creating antiviral drugs. :
 
 * "Complete SARS virus genome sequences have been determined from more than twenty different isolates so far... The ability of the coronavirus to recombine has been utilized as a genetic tool for manipulating the coronavirus genome""
@@ -128,7 +79,60 @@ The microbiology of SARS coronavirus builds on the expertise developed in the pr
 
 * "The identification of angiotensin-converting enzyme 2 (ACE2) as a functional receptor for the SARS CoV has opened up possibilities of treatment strategies such as interference of binding or fusion of SARS CoV with target cells"
 
+***
 
+Control of the spread of SARS lead to immediate government measures to ensure that teh spread of the disease is limited across health care workers, patients, and the general public. Personal protective equipment is recommended including N95 masks. Hand hyiene guidelines is emphasized (especially the use of alcohol basedhand rubs and antimicrobial soap). Mobile SARS containment teams gather information on the SARS cases and recommend infection control practices. Contact tracing and quarentine were also implemented by the central Chinese government:
+
+* "Subsequent spread of the SARS-coronavirus from these cases to primary contacts within the health care system was in part due to the lack of recognition and immediate application of infection control procedures, including personal protective gear that would have prevented respiratory droplet transmission of the virus"
+
+* "With increasing understanding of the condition and the recognition of the magnitude of the problem by the central Chinese government, effective control measures including proper isolation of infected cases, meticulous contact tracing, appropriate quarantine and stringent infection control measures in the healthcare facilities"
+
+* "Since Hong Kong is a highly dense community, the government also emphasised the importance of avoiding: (1) places and restaurants that are too crowded, (2) traveling to areas considered as “hot spots” (places and building were SARS infections have been confirmed), (3) children's outings while schools are suspended, (4) kissing and shaking hands in social encounters, and (5) the importance of hand hygiene"
+
+* "A slew of information on infection control measures such as the use of the N-95 mask, gloves, shoe and head covers, goggles, gowns, hand washing, change of clothing, disinfection of facilities and isolation rooms and hospitals provided the public with a basic understanding of how to assess the risk of spread and the need to contain the disease "
+
+* "An N95 mask was applied, and the patient was triaged to the negative pressure airflow isolation room in the emergency department"
+
+* "Special handling procedures for garbage, linen, bedpans, and urinals are in place, and terminal cleaning of patient rooms is done when the patient leaves the emergency department."
+
+* "According to these new hand-hygiene guidelines, the use of an alcohol-based hand rub is the preferred method of hand hygiene in the health care setting...  Some investigators use other terms for hand hygiene, such as hand antisepsis, disinfection, degerming, decontamination, or sanitizing...  In general, “hand antisepsis” indicates hand hygiene with an antiseptic agent, either washing the hands with an antimicrobial soap or using an alcohol-based hand rub...  The recent epidemic of severe acute respiratory syndrome (SARS) emphasized the importance of good hand hygiene once again; alcohol effectively kills all coronaviruses"
+
+* "A total of 105 emergency department staff at our hospital have had their temperature monitored, initially three times a day until late August 2003, and now twice daily...With proper staff protection, effective triage and isolation of patients, and control of visitors, we managed to limit the transmission of SARS in our emergency department"
+
+* "Mobile SARS containment teams (mobile teams) were organized to investigate reported cases of SARS and to assess hospital infection control practices...  Activities of mobile teams included (1) categorization of SARS cases by use of epidemiologic, clinical, and laboratory data in comparison with the WHO case definition of SARS,15 (2) direct observation and demonstration of recommended SARS infection control practices, usually simultaneously, and (3) provision of personal protective equipment (PPE) to hospitals actively evaluating patients for SARS infection"
+
+* "The previous day, the Ministry of Health in Singapore had declared Tan Tock Seng Hospital (TTSH), where the first cluster of SARS infections happened, as the national SARS hospital...  These excellent case definitions were designed for epidemiological investigation but had limited utility for clinicians managing cases presenting to busy hospital emergency departments...  Whereas the universal use of PPE protected staff, an undiagnosed SARS patient, with no recorded fever, was the source of infection for two other patients in the emergency department and for the visitor to the adjacent bed...  PPE use is still mandated in emergency departments and isolation areas at the time of writing, although we have not had a single case of SARS in our hospital since the end of April 2003"
+
+
+***
+
+The SARS pandemic illustrates several weak points in public health and government policy throughout the world. This time slice includes a range of topics on how government agencies could create systems to prepare for a new global health emergency. These measures include disease surveillance systems, training for public health and health care workers, information technology systemst to link data across fields, and tracking/monitoring cases. : 
+
+* "Realizing the weakness of its public health systems, China is undertaking tremendous efforts to improve its public health system by leveraging the power of information technology...  The Chinese central and local governments have appropriated sizable financial resources to build a public health emergency response information system (PHERIS)"
+
+* "Surveillance systems, including the National Electronic Telecommunications System for Surveillance (NETSS), the National Electronic Disease Surveillance System (NEDSS), the National Healthcare Safety Network (NHSN), and the Environmental Public Health Tracking Network"
+
+* "Other federal initiatives include: (1) the National Electronic Disease Surveillance System (NEDSS) which is an initiative that promotes the use of data and information system standards to advance the development of efficient, integrated, and interoperable surveillance systems at federal, state and local levels [19], (2) the BioNet which is a national network of public health laboratories and federal food regulatory agencies helping the CDC to rapidly detect and determine possible links between disease agents during terrorist attacks [20], and (3) the National Health Information Infrastructure (NHII) which is an initiative set forth to improve the effectiveness, efficiency and overall quality of health and health care in the US, a comprehensive knowledge-based network of interoperable systems, and the set of technologies, standards, applications, systems, values, and laws that support all facets of individual health, health care, and public health"
+
+* "Other key components of an effective SARS control strategy include the following: (1) systems for rapid and frequent communication of crucial information about SARS; (2) education and training of public health and health care workers about the clinical and epidemiological aspects of SARS, appropriate use and interpretation of laboratory tests, and best practices for effective use of infection control strategies; and (3) efficient information technology systems that provide a means to link clinical, epidemiological, and laboratory data on SARS cases and to disseminate this information locally, nationally, and globally, and systems that allow rapid identification, tracking, evaluation, and monitoring of contacts of SARS cases"
+
+* "In order to integrate isolated information systems which support communications for public health labs, the clinical community, and state and local health departments and to capitalize on the potential for a cross-fertilization of data exchange, some national level projects have been implemented in the US for early detection of public health threats"
+
+* "Unlike the UK national strategy documents and plans, the US National Health Information Infrastructure Strategy document (also known as "Information for Health") refers explicitly to GIS and real-time health and disease monitoring and states that "public health will need to include in its toolkit integrated data systems; high-quality community-level data; tools to identify significant health trends in real-time data streams; and geographic information systems" ...  Their experience is a good example of research into the kind of partnerships (community/academia) that are also required to realise the envisaged national spatial health information infrastructure in the UK"
+
+Aside from government preparadeness, a great deal of coordination across swaths of society is needed to address a public health emergency and inequality in resources across a nation is a major hurdle for combatting a pandemic  :
+
+* "There were significant disparities between "have" and "have not" provinces and regions in their capacity to address public health problems...  In addition, the resources to deliver comprehensive, high quality public health programs and services do not appear to be evenly distributed across Canada"
+
+* "Although aggregate global health indicators have improved substantially since the middle of the past century, the gross health inequalities highlighted in the Alma-Ata Declaration persist"
+
+* "Specifically, the following types of interactive systems are available only to a limited extent in most health departments: a health department online disease surveillance system, a statewide integrated electronic surveillance system, a statewide interactive video system, a wireless communication system, interactive videoconferencing, telemedicine linkages with laboratories, blast fax and e-mail, interactive, high-speed, fiber-optic video networks, and videoconferencing systems"
+
+* "Public health services are largely delivered through organized systems built around a base of governmental services administered by health departments at the national, state, and local levels...  However, other public- and private-sector organizations are involved in the development, delivery, and evaluation of public health services, and the role of these organizations is increasing in scope over time...  This is particularly evident in the development of effective public health responses to emergency situations... "
+
+* "In order to implement community-based public health measures and institution-based infection control measures, the involvement of multiple partners is needed, including key health professional groups, non-governmental organizations, the media, businesses and schools...  In Canada, information on health events is communicated openly and rapidly to the public, experts and health care providers to the media; therefore, public health spokespersons must be proactive in providing the correct information expediently to the public"
+
+* "There are a variety of broader issues that can influence the overall impact of the public health response, including economic support for individuals/organizations in isolation; ethical and legal issues related to public reporting of cases; mechanisms to enforce and create incentives to maintain quarantine, etc"
 
 
 ## Topic Infection control for Health Care workers: Topic words 

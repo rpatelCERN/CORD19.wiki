@@ -53,12 +53,11 @@ State, local and central governments along with inter-government organizations (
 * ""The most prominent and recent process in which public health sovereignty has been ceded from countries to an international body is the adoption of the new International Health Regulations (IHR) by the 58th World Health Assembly (WHA) in May 2005, which entered into force in June 2007 (WHO 2005)"
 
 
-Surveillance:
+There are several documents that propose disease surveillance systems, in particular surveillance systems for both animals and humans given that severely infectious diseases can be from zoonoses. An early warning system could be made by linking disease surveillance systems across hospitals,  public health agencies and laboratories: 
 
 " Surveillance systems are the foundation on which disease control systems sit... With most human pathogens originating as zoonoses, surveillance systems have until now relied on surveillance of animals and human beings."
 
 "Animal and public health systems need to be made fit for purpose, not only to provide for domestic needs, but also to prevent, contain, or mitigate the emergence and spread of infectious diseases""
-
 
 "Linkage of these surveillance systems would create the beginnings of a circumpolar network of hospitals, public health agencies, and reference laboratories throughout the Arctic to collect, compare, and share uniform laboratory and epidemiologic data on infectious diseases of concern, and assist in the formulation of prevention and control strategies"
 

@@ -24,9 +24,9 @@ Since health care workers were a key vulnerable group suscepitble to SARS infect
 
 In the SARS pandemic, assessing the occupational risk to health care workers and primary care professionals was a key missing piece that resulted in a large number of infections. Nosocomial, hospital-based, infections can boost epidemic outbreaks especially  in densely packed urban communities. Also air quality in indoor settings like hotels could also boost conditions for an epidemic. A key site for super-spreading events for the SARS pandemic was a 4 star luxury hotel. 
 
-*"The outbreak of SARS in Hong Kong exposed the lack of support and guidance for GPs and other primary healthcare professionals during a public health crisis"
+* "The outbreak of SARS in Hong Kong exposed the lack of support and guidance for GPs and other primary healthcare professionals during a public health crisis"
 
-"Nosocomial infection, that is, infection in healthcare facilities, is health-threatening for hospitalized patients and caregivers (Gastmeier et al... , 2004) , nosocomial infection serves as an initiator or a booster of epidemic outbreaks at urban community and world-wide levels"
+* "Nosocomial infection, that is, infection in healthcare facilities, is health-threatening for hospitalized patients and caregivers (Gastmeier et al... , 2004) , nosocomial infection serves as an initiator or a booster of epidemic outbreaks at urban community and world-wide levels"
 
 * "In conclusion, the present study examined the spread of nosocomial infection in explicitly structured and observation-based social networks in a hospital, emphasizing the importance of controlling medical doctors as a potential major vector of diseases"
 
@@ -38,6 +38,8 @@ In the SARS pandemic, assessing the occupational risk to health care workers and
 
 * " In addition, the severe acute respiratory syndrome (SARS) broke out in a four-star hotel in Hong Kong has increased the public awareness to indoor air quality of hotels"
 
+
+***
 
 State, local and central governments along with inter-government organizations (e.g. WHO) each play a role in the pandemic response, but there is some tension in sharing the power to make public health policy. In one document this is described in terms of the sovereignty of national governments, in another it is thought of in terms of competing health policies. In developing countries, the tension is not in sharing power but having the resources (like antiviral drugs for rapid containment) to enact recommending polices. 
 
@@ -63,14 +65,15 @@ There are several documents that propose disease surveillance systems, in partic
 
 "ED-based syndromic surveillance systems with autonomous sensing and reporting capabilities can provide early warning and earlier recognition of suspicious patterns...  Syndromic surveillance has been recognized to be especially applicable to airborne respiratory infections that can be insidious and highly contagious"
 
-
+***
 
 
 Public health can be thought of as a delicate dance between the public good and the specific needs of an individual. Also this relationship has changed considerably from the 1918 influenza epidemic up to the SARS epidemic. The general expectation of the public is that due to major advances in modern medicine most crises will be speedily resolved with prompt infection control and development of a vaccine. Risk perception of an individual or a network of individuals is key to understand the behavioural response to an epidemic. 
 
-* ""This meant that traditional public health measures, such as tracing and isolating cases, were effective public health measures (Baker, 2003)...  That these public health measures were effective had implications for how the public came to view the risks associated with SARS, and the development of public behaviour over the course of the outbreak... SARS is perhaps the most striking example in modern times of the widespread use of traditional, non-medical, public health measures to contain an infectious disease outbreak"
+* "This meant that traditional public health measures, such as tracing and isolating cases, were effective public health measures (Baker, 2003)...  That these public health measures were effective had implications for how the public came to view the risks associated with SARS, and the development of public behaviour over the course of the outbreak... SARS is perhaps the most striking example in modern times of the widespread use of traditional, non-medical, public health measures to contain an infectious disease outbreak"
 
 * "By comparing and contrasting the way in which public health authorities in Toronto managed the 1918 influenza pandemic and SARS in 2003, we can see how a century of medical advances had conditioned the public and health care professionals to expect prompt control of communicable diseases, speedy development of a prophylactic vaccine, and effective exchange of information at the provincial, national, and international levels"
+
 * "Interestingly, the conflict between the individual and the public health officer appears to be most pronounced when the cost of antiviral drug treatment or the effectiveness of antiviral drugs in reducing the adverse effects of infection are intermediate "
 * "Personal risk perception and network risk perception, on the other hand, are estimations of one’s own and close others’ very specific probability to contract SARS or avian influenza or to die from this disease"
 

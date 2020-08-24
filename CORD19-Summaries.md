@@ -1,4 +1,16 @@
-Welcome to the CORD19 wiki! It contains a summary of the results output from the CORD crusher code:
+**Welcome to the CORD19 wiki! It contains a summary of the results output from the CORD crusher code:**
+
+Each summary is formatted as follows:
+
+1. An executive summary that is written by me based on quotes from the long summaries and short summaries (listed below)
+
+2. The top 10 topic words for each topic
+
+3. For each topic there is a list of the 5 most typical publications based on the TF-IDF scores of the full text document to all other documents (with either topic embedding from NMF or matched text to topic words)
+
+4. A long summary based on the 5 highest TF-IDF scores for all matched lines with matched text to topic words in a document. This results in a paragraph of words from a single document where each sentence contains a topic word. Each paragraphs is compared to all the others and ranked by TF-IDF score and the top 5 are kept. 
+
+5. A short summary, where only sentences with matched topic words are compared and ranked by TF-IDF. 
 
 # Early Publications:
 ## [Publications 1960-1970](https://github.com/rpatelCERN/CORD19/wiki/CORD19-Time-slice-before-1970)

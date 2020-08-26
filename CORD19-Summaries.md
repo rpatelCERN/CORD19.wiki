@@ -33,4 +33,4 @@ Each summary is formatted as follows:
 # COVID-19: 
 ## [Initial Outbreak and Zoonotic origin studies](https://github.com/rpatelCERN/CORD19/wiki/COVID-19-Initial-Outbreak-and-Zoonotic-Origin-investigations)
 ## [ACE2 Receptor and Antiviral inhibitors](https://github.com/rpatelCERN/CORD19/wiki/COVID-19:-Coronavirus-to-ACE2-Receptor-binding)
-
+## [Similarities to MERS and SARS Coronaviruses](https://github.com/rpatelCERN/CORD19/wiki/COVID-19:-Similarities-and-Strategies-from-MERS-and-SARS)

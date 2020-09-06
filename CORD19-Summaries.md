@@ -32,7 +32,9 @@ Each summary is formatted as follows:
 
 # COVID-19: 
 ## [Initial Outbreak and Zoonotic origin studies](https://github.com/rpatelCERN/CORD19/wiki/COVID-19-Initial-Outbreak-and-Zoonotic-Origin-investigations)
+## [Diagnostics and Features](https://github.com/rpatelCERN/CORD19/wiki/COVID-19-Diagnostic-Tests-and-features)
 ## [ACE2 Receptor and Antiviral inhibitors](https://github.com/rpatelCERN/CORD19/wiki/COVID-19:-Coronavirus-to-ACE2-Receptor-binding)
 ## [Similarities to MERS and SARS Coronaviruses](https://github.com/rpatelCERN/CORD19/wiki/COVID-19:-Similarities-and-Strategies-from-MERS-and-SARS)
 ## [ICU clinical issues](https://github.com/rpatelCERN/CORD19/wiki/COVID-19:-ICU-clinical-issues)
+## [Critical Patients](https://github.com/rpatelCERN/CORD19/wiki/COVID-19-Critical-Patients-and-co-morbodities)
 ## [Pubic Health, mental health, and Social Distancing](https://github.com/rpatelCERN/CORD19/wiki/COVID-19-Public-Health-Policy-Focus:-Health-Care-workers,-Mental-Health,-and-Social-Distancing)
